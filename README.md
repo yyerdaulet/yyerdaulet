@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi 👋 I'm Yerdaulet, Java Spring Developer
 
-<!--
-**yyerdaulet/yyerdaulet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Backend developer specializing in Java and Spring Boot  
+🚀 Building REST APIs and backend systems  
+📚 Focused on clean architecture and best practices
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
+- Java
+- Spring Boot, Spring MVC
+- REST API
+- SQL, PostgreSQL
+- Git, Maven
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+- Spring Security
+- Hibernate
+- Docker
+
+## 📫 Contact
+- GitHub: https://github.com/yyerdaulet
+- Email: yerdauletya@gmail.com
