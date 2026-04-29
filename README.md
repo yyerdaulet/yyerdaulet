@@ -14,7 +14,9 @@
 ## 🌱 Currently Learning
 - Spring Security
 - Hibernate
-- Docker
+- Microservices/Rabbit MQ
+- AI agents
+- Programming Patterns/Clean Architecture
 
 ## 📫 Contact
 - GitHub: https://github.com/yyerdaulet
